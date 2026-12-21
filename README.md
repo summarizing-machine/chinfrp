@@ -1,1 +1,1 @@
-### Thingking Machine (chinfrp)
+### Summarizing Machine (chinfrp)
